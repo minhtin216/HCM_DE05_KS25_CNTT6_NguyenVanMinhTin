@@ -1,0 +1,189 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="CTZisBcAR35cQfOgTOT3">
+    <mxGraphModel dx="1212" dy="715" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-129" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="295" y="230" as="sourcePoint" />
+            <mxPoint x="360" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-130" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="team_id" vertex="1">
+          <mxGeometry height="30" width="90" x="130" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-186" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-131" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-155" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-131" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="team_name" vertex="1">
+          <mxGeometry height="30" width="90" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-182" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-132" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="OKs_vQHfsiKRLpaxfHyL-155" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-132" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="team_national" vertex="1">
+          <mxGeometry height="30" width="90" x="250" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-185" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-133" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-155">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-133" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="team_owner" vertex="1">
+          <mxGeometry height="30" width="90" x="60" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-184" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-134" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-155">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-134" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="team_founded" vertex="1">
+          <mxGeometry height="30" width="90" x="60" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-135" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="N">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="230" as="sourcePoint" />
+            <mxPoint x="500" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-136" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="260" as="sourcePoint" />
+            <mxPoint x="560" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-180" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-157" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-137" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="player_id" vertex="1">
+          <mxGeometry height="30" width="90" x="520" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-178" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-157">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-138" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="player_name" vertex="1">
+          <mxGeometry height="30" width="90" x="670" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-177" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-157" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-139" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="player_NickName" vertex="1">
+          <mxGeometry height="30" width="100" x="670" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-179" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-140" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.208;exitY=0.935;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;curved=1;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-157">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-140" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="player_position" vertex="1">
+          <mxGeometry height="30" width="90" x="645" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-181" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-157">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-141" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="playe_salary" vertex="1">
+          <mxGeometry height="30" width="90" x="400" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-176" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-142" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-157">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-142" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="team_id fk" vertex="1">
+          <mxGeometry height="30" width="90" x="640" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-143" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="N">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="410" as="sourcePoint" />
+            <mxPoint x="560" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-144" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="N">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="530.0000000000002" as="sourcePoint" />
+            <mxPoint x="400" y="530.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-145" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="N">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="530.0000000000002" as="sourcePoint" />
+            <mxPoint x="260" y="530.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-146" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="MStatistic_id" vertex="1">
+          <mxGeometry height="30" width="90" x="660" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-174" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-147" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-159">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-147" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="MStatistic_kills" vertex="1">
+          <mxGeometry height="30" width="90" x="662.5" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-173" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-148" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-159">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-148" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="MStatistic_deaths" vertex="1">
+          <mxGeometry height="30" width="100" x="655" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-149" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="MStatistic_assists" vertex="1">
+          <mxGeometry height="30" width="105" x="640" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-169" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-150" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-159">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-150" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="player_id fk" vertex="1">
+          <mxGeometry height="30" width="100" x="380" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-170" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-151" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-159" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-151" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="match_id fk" vertex="1">
+          <mxGeometry height="30" width="100" x="500" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-165" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-152" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-161" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-152" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="match_id" vertex="1">
+          <mxGeometry height="30" width="100" x="100" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-166" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-153" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-161">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-153" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="match_date" vertex="1">
+          <mxGeometry height="30" width="100" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-167" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-154" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-161" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-154" parent="1" style="rounded=1;whiteSpace=wrap;html=1;;shape=ellipse" value="match_result" vertex="1">
+          <mxGeometry height="30" width="100" x="100" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-155" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Team" vertex="1">
+          <mxGeometry height="60" width="120" x="175" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-156" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Has" vertex="1">
+          <mxGeometry height="80" width="80" x="360" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-157" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Player" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-158" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Has" vertex="1">
+          <mxGeometry height="80" width="80" x="520" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-159" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Match_Statistic" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-160" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Has" vertex="1">
+          <mxGeometry height="80" width="80" x="320" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-161" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Match" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-171" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-149" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.918;entryY=1.001;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-159">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-175" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-146" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.831;entryY=-0.066;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-159">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKs_vQHfsiKRLpaxfHyL-183" edge="1" parent="1" source="OKs_vQHfsiKRLpaxfHyL-130" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.348;entryY=0.009;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;endArrow=none;endFill=0;" target="OKs_vQHfsiKRLpaxfHyL-155">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
